@@ -2,7 +2,7 @@
   "meta": {
     "organization": "Association of Veterinary Technician Educators (AVTE)",
     "managedBy": "TVD Associates",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-11-30",
     "version": "1.0",
     "note": "Live - auto-deployed via GitHub."
   },
@@ -28,6 +28,13 @@
         "VTNE",
         "credentialing",
         "coalition"
+      ],
+      "documents": [
+        {
+          "title": "CCVR letter to AAVSB President: VTNE financial transparency",
+          "date": "2026-11-30",
+          "url": "/docs/2026-11-30-CCVR-letter-to-AAVSB.pdf"
+        }
       ]
     },
     {
